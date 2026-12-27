@@ -1,0 +1,1 @@
+import{r}from"./core-C9VaBKBY.js";async function t(t,n){await r(`plugin:opener|open_url`,{url:t,with:n})}async function n(t,n){await r(`plugin:opener|open_path`,{path:t,with:n})}async function e(t){return r(`plugin:opener|reveal_item_in_dir`,{paths:typeof t==`string`?[t]:t})}export{n as openPath,t as openUrl,e as revealItemInDir};
